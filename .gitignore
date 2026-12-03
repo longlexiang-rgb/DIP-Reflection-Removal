@@ -1,0 +1,55 @@
+# ---------- 数据集（4.4 GiB，从 Hugging Face 重新下载，绝不入库） ----------
+data/OpenRR-5k/
+data/code/
+data/.hf-cache/
+
+# ---------- 压缩包、课程讲义与断点文件 ----------
+*.zip
+*.part
+*.tar
+*.gz
+*.pdf
+
+# ---------- 图片（docs/ 下的配图除外） ----------
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+!docs/*.jpg
+!docs/*.jpeg
+!docs/*.png
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------- 模型权重 ----------
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+weights/
+checkpoints/
+
+# ---------- 工作区与系统杂项 ----------
+.workbuddy/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 日志与临时产物 ----------
+*.log
+output/
+results/
